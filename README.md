@@ -8,6 +8,7 @@ An end-to-end Excel project: raw transaction data cleaned with Power Query, anal
 - **Tools:** Microsoft Excel (Power Query, Data Model, PivotTables, PivotCharts, conditional formatting)
 - **Data:** "E-commerce Business Transaction" dataset by Gabriel Ramos, from Kaggle. 536,350 rows, 8 columns, 1 Dec 2018 to 9 Dec 2019
 - **Full report (PDF):** [Ecommerce_Sales_Analysis_Report.pdf](Ecommerce_Sales_Analysis_Report.pdf)
+- - **Excel workbook (view or download):** [OneDrive link](https://1drv.ms/x/c/3e0af443dca45248/IQCRq5QAq0i0Q55WYEz0x0LoAVFwgWJG3F9QxE-D1qpnsjw?e=6JLpk9)
 
 ## Business questions
 1. How have revenue and orders changed month by month?
